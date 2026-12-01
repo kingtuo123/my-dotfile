@@ -3,7 +3,7 @@ UID  := 1000
 
 .SILENT:
 all:
-	echo "Available use:  default  home  wayland  dbus  audio  gpu  fonts  music"
+	echo "Available use:  default  home  wayland  dbus  audio  gpu  fonts  music  pictures  downloads"
 
 
 ################################################## - ##################################################
@@ -115,5 +115,25 @@ endef
 
 music: ~/Music
 	$(eval $(use_music))
+
+
+################################################## pictures ##################################################
+define use_pictures
+OPT += -v ~/Pictures:/home/$(USER)/Pictures
+endef
+
+
+pictures: ~/Pictures
+	$(eval $(use_pictures))
+
+
+################################################## downloads ##################################################
+define use_downloads
+OPT += -v ~/Downloads:/home/$(USER)/Downloads
+endef
+
+
+downloads: ~/Downloads
+	$(eval $(use_downloads))
 
 

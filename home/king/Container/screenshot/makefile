@@ -2,7 +2,7 @@ PN  := screenshot
 PV  := latest
 
 
-USE := default  home  wayland  dbus  audio  gpu  fonts
+USE := default  home  wayland  dbus  audio  gpu  fonts  pictures
 OPT := --network none
 
 

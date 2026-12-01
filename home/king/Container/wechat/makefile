@@ -3,7 +3,7 @@ PV  := 4.1.13
 URI := https://dldir1v6.qq.com/weixin/Universal/Linux/WeChatLinux_x86_64.deb
 
 
-USE := default  home  wayland  dbus  audio  fonts
+USE := default  home  wayland  dbus  audio  fonts  pictures  downloads
 OPT := --network bridge
 
 

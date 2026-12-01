@@ -25,6 +25,7 @@ exec /usr/bin/gentoo-pipewire-launcher restart &>/dev/null &
 exec make -C ~/Container/fcitx5 &
 exec mako &
 exec wlsunset -l 28 -L 120 -t 5000 -T 6000 &
+exec /home/king/.config/sway/scripts/dsh-ssh-forwarding.sh &
 exec swayidle -w timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"'
 
 
@@ -212,7 +213,7 @@ assign     [ app_id = "clash-verge"                ] workspace $ws-proxy
 for_window [ app_id = "com.follow.clash"           ] floating enable
 assign     [ app_id = "com.follow.clash"           ] workspace $ws-proxy
 for_window [ app_id = "remote-viewer"              ] floating enable
-for_window [ app_id = "wechat"                     ] floating enable
+for_window [ app_id = "wechat"                     ] workspace $ws-wechat, floating enable, border none
 assign     [ app_id = "wechat"                     ] workspace $ws-wechat
 for_window [ app_id = "swayimg"                    ] floating enable
 for_window [ app_id = "baidunetdisk"               ] floating enable, border pixel

@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Exec=incus exec dsh -- machinectl shell arch@.host /bin/bash -l -c 'dsh-web'
+Name=dsh-web

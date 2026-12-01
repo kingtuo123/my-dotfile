@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Exec=incus exec debian -- su - debian -c 'flatpak run cn.xfangfang.wiliwili'
+Name=wiliwili

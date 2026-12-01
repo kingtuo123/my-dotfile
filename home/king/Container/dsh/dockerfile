@@ -1,0 +1,15 @@
+FROM arch-base:latest
+
+ARG USER
+ARG PKG="nodejs npm"
+
+USER root
+WORKDIR /root
+
+RUN pacman -S --noconfirm ${PKG} && pacman -Scc --noconfirm
+RUN npm config set registry https://registry.npmmirror.com && npm install -g @deepseek-ai/dsh
+
+USER ${USER}
+WORKDIR /home/${USER}
+
+CMD [ "dsh", "web", "--no-open" ]
